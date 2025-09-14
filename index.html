@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee - Savor the Perfect Brew</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="container nav-container">
+            <a href="#" class="logo">Coffee</a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header id="home">
+        <div class="container">
+            <h1 class="hero-logo">Coffee</h1>
+            <p class="tagline">Savor the Perfect Brew!</p>
+            <a href="#products" class="cta-button">Explore Our Coffees</a>
+        </div>
+    </header>
+
+
+
+    <!-- About Section with Full-Width Video -->
+<section class="about" id="about">
+  <div class="about-video-wrapper">
+    <video autoplay loop muted playsinline>
+      <source src="about_video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay content on video -->
+    <div class="about-overlay">
+      <h2>About Us</h2>
+      <div class="about-text">
+        <h3>Our Coffee Journey</h3>
+        <p>Founded in 2010, Coffee Brew began as a small family-owned café with a passion for exceptional coffee. Our journey started with a simple mission: to source the finest coffee beans from around the world and roast them to perfection.</p>
+        <p>Today, we continue that tradition, working directly with farmers who practice sustainable agriculture. Our master roasters carefully craft each batch to highlight the unique characteristics of every bean.</p>
+        <p>We believe that great coffee is not just a beverage, but an experience that brings people together and creates lasting memories.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Features Section -->
+<section class="features" id="features">
+  <div class="container">
+    <h2 class="section-title">Our Special Features</h2>
+    <div class="features-grid">
+      
+      <div class="feature-item">
+        <div class="feature-icon">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <div class="feature-content">
+          <h3>Express</h3>
+          <p>Strong, bold, and full of flavor. Our espresso is crafted to perfection for true coffee lovers.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon">
+          <i class="fas fa-mug-hot"></i>
+        </div>
+        <div class="feature-content">
+          <h3>Latte</h3>
+          <p>Smooth and creamy with the perfect balance of espresso and steamed milk. A classic favorite.</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon">
+          <i class="fas fa-snowflake"></i>
+        </div>
+        <div class="feature-content">
+          <h3>Cold Brew</h3>
+          <p>Our signature cold brew method creates a smooth, rich flavor that's worth the wait.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Products Section -->
+<section class="products" id="products">
+  <div class="container products-container">
+    <h2 class="section-title">Our Coffee Selection</h2>
+
+    <div class="products-scroll-container" id="products-scroll">
+      <div class="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_1.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Classic Espresso</h3>
+            <p class="product-price">$3.50</p>
+            <p class="product-desc">Strong and aromatic, the perfect pick-me-up with rich crema and intense flavor.</p>
+            <a href="#" class="order-btn" data-product="Classic Espresso" data-price="3.50">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_2.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Caramel Macchiato</h3>
+            <p class="product-price">$4.75</p>
+            <p class="product-desc">Sweet caramel meets bold espresso, topped with frothy milk and caramel drizzle.</p>
+            <a href="#" class="order-btn" data-product="Caramel Macchiato" data-price="4.75">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_3.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Mocha Delight</h3>
+            <p class="product-price">$4.95</p>
+            <p class="product-desc">Chocolate and coffee - the perfect combination topped with whipped cream.</p>
+            <a href="#" class="order-btn" data-product="Mocha Delight" data-price="4.95">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_4.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Cappuccino</h3>
+            <p class="product-price">$4.25</p>
+            <p class="product-desc">Perfectly balanced espresso with steamed milk and a thick layer of foam.</p>
+            <a href="#" class="order-btn" data-product="Cappuccino" data-price="4.25">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_5.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Iced Americano</h3>
+            <p class="product-price">$3.95</p>
+            <p class="product-desc">Refreshing blend of espresso and cold water served over ice.</p>
+            <a href="#" class="order-btn" data-product="Iced Americano" data-price="3.95">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_6.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Flat White</h3>
+            <p class="product-price">$4.50</p>
+            <p class="product-desc">Smooth espresso with velvety microfoam for a rich and creamy experience.</p>
+            <a href="#" class="order-btn" data-product="Flat White" data-price="4.50">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_7.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Hazelnut Latte</h3>
+            <p class="product-price">$4.85</p>
+            <p class="product-desc">Smooth latte with the rich, nutty flavor of hazelnut syrup.</p>
+            <a href="#" class="order-btn" data-product="Hazelnut Latte" data-price="4.85">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_8.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Vanilla Bean</h3>
+            <p class="product-price">$4.65</p>
+            <p class="product-desc">Delicate vanilla flavor combined with our signature espresso blend.</p>
+            <a href="#" class="order-btn" data-product="Vanilla Bean" data-price="4.65">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('product_9.avif');"></div>
+          <div class="product-content">
+            <h3 class="product-title">Irish Cream</h3>
+            <p class="product-price">$5.25</p>
+            <p class="product-desc">Indulgent blend of espresso with Irish cream syrup and whipped cream.</p>
+            <a href="#" class="order-btn" data-product="Irish Cream" data-price="5.25">Order Now</a>
+          </div>
+        </div>
+
+          <!-- Product 10 -->
+      <div class="product-card">
+        <div class="product-img" style="background-image: url('product_10.jpg');"></div>
+        <div class="product-content">
+          <h3 class="product-title">Mocha</h3>
+          <p class="product-price">$4.80</p>
+          <p class="product-desc">Rich chocolate with espresso and steamed milk.</p>
+          <a href="#" class="order-btn" data-product="Mocha" data-price="4.80">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Product 11 -->
+      <div class="product-card">
+        <div class="product-img" style="background-image: url('product_11.jpg');"></div>
+        <div class="product-content">
+          <h3 class="product-title">Caramel Macchiato</h3>
+          <p class="product-price">$5.00</p>
+          <p class="product-desc">Espresso, milk, and caramel drizzle for a sweet finish.</p>
+          <a href="#" class="order-btn" data-product="Caramel Macchiato" data-price="5.00">Order Now</a>
+        </div>
+      </div>
+
+        <!-- Product 12 -->
+      <div class="product-card">
+        <div class="product-img" style="background-image: url('product_12.jpg');"></div>
+        <div class="product-content">
+          <h3 class="product-title">Cappuccino</h3>
+          <p class="product-price">$4.20</p>
+          <p class="product-desc">Perfectly frothed milk with a smooth espresso base.</p>
+          <a href="#" class="order-btn" data-product="Cappuccino" data-price="4.20">Order Now</a>
+        </div>
+      </div>
+
+      </div>
+    </div>
+
+    <div class="scroll-controls">
+      <button class="scroll-btn" id="scroll-left">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="scroll-btn" id="scroll-right">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Order Form Modal -->
+<div class="modal" id="orderModal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <input type="hidden" id="productName" name="productName">
+      <input type="hidden" id="productPrice" name="productPrice">
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Delivery Address</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantity</label>
+        <select id="quantity" name="quantity">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+      </div>
+
+      <!-- Total Price -->
+      <div class="form-group">
+        <label for="totalPrice">Total Price</label>
+        <input type="text" id="totalPrice" name="totalPrice" readonly>
+      </div>
+
+      <div class="form-group">
+        <label for="instructions">Special Instructions (Optional)</label>
+        <textarea id="instructions" name="instructions" rows="3"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Place Order</button>
+    </form>
+  </div>
+</div>
+<!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery-grid">
+        <img src="gallery_img_1.jpg" alt="Coffee Art">
+        <img src="gallery_img_2.jpg" alt="Cafe Interior">
+        <img src="gallery_img_3.jpg" alt="Latte Art">
+        <img src="gallery_img_4.jpg" alt="Coffee Beans">
+        <img src="gallery_img_5.jpg" alt="Coffee Beans">
+        <img src="gallery_img_6.jpg" alt="Coffee Beans">
+        <img src="gallery_img_7.jpg" alt="Coffee Beans">
+        <img src="gallery_img_8.jpg" alt="Coffee Beans">
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p>"The best coffee I’ve ever tasted. Cozy ambiance and lovely staff!"</p>
+          <h4>- Sarah K.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"Their cold brew is unmatched. Always fresh and flavorful."</p>
+          <h4>- John D.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"I love their caramel macchiato! It's my daily morning ritual."</p>
+          <h4>- Emily R.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="benefits-container">
+                <div class="benefit">
+                    <div class="benefit-number">200+</div>
+                    <h3 class="benefit-title">Flavor Variations</h3>
+                    <p>From classic blends to exotic single-origin beans</p>
+                </div>
+                
+                <div class="benefit">
+                    <div class="benefit-number">100%</div>
+                    <h3 class="benefit-title">Organic Sourcing</h3>
+                    <p>Ethically sourced from sustainable farms worldwide</p>
+                </div>
+                
+                <div class="benefit">
+                    <div class="benefit-number">24/7</div>
+                    <h3 class="benefit-title">Customer Support</h3>
+                    <p>Our coffee experts are always ready to assist you</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">WELL TODAY</h2>
+                <a href="#products" class="cta-button">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Coffee</h3>
+                    <p>Savor the perfect brew every time. We're passionate about delivering the finest coffee experience.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Hours</h3>
+                    <p>Monday-Friday: 7am - 8pm</p>
+                    <p>Saturday: 8am - 9pm</p>
+                    <p>Sunday: 8am - 6pm</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Brew City</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@coffeebrew.com</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Coffee Brew. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<script src="./script.js"></script>
+</body>
+</html>
